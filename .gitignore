@@ -1,0 +1,19 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Exported binaries & release archives (distribute via GitHub Releases)
+*.exe
+*.pck
+*.zip
+*.dmg
+*.AppImage
+*.wasm
+build/
+dist/
+releases/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.tmp
